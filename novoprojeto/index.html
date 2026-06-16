@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>Entregadores</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="background-circle one"></div>
+  <div class="background-circle two"></div>
+
+  <div class="container">
+
+    <div class="header">
+
+      <div class="icon-box">
+        🛵
+      </div>
+
+      <h1>
+        Sistema de Entregadores
+      </h1>
+
+      <p>
+        Gerencie parceiros de entrega
+        de forma rápida e organizada
+      </p>
+
+    </div>
+
+    <div class="card-form">
+
+      <div class="input-group">
+
+        <label>
+          Nome do Entregador
+        </label>
+
+        <input
+          id="nome"
+          type="text"
+          placeholder="Digite o nome do entregador"
+        >
+
+      </div>
+
+      <div class="input-group">
+
+        <label>
+          Quantidade de Entregas
+        </label>
+
+        <input
+          id="entregas"
+          type="number"
+          placeholder="Digite o total de entregas"
+        >
+
+      </div>
+
+      <button id="btnEntregador">
+        Adicionar Entregador
+      </button>
+
+    </div>
+
+    <div class="contador-box">
+
+      <h2 id="contador">
+        Total de entregadores: 0
+      </h2>
+
+    </div>
+
+    <div id="lista"></div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
